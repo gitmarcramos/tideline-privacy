@@ -1,0 +1,39 @@
+# Tideline : politique de confidentialité
+
+Dernière mise à jour : 30 novembre 2026.
+
+> Tideline est actuellement distribuée **uniquement via TestFlight**. Elle n'est pas disponible sur l'App Store à ce jour.
+
+## Ce que fait Tideline
+
+Tideline est une application iPhone de budget et d'épargne. Elle fonctionne sur ton appareil, et tes données sont enregistrées sur ton iPhone.
+
+## Données stockées sur ton iPhone
+
+Les revenus, les enveloppes, les opérations, les versements et les réglages que tu saisis ou importes restent sur l'appareil. L'app ne les envoie à aucun serveur de l'éditeur. Elle n'utilise ni analytics ni outil de suivi.
+
+Tideline ne stocke ni IBAN, ni numéro de compte, ni identifiant de connexion à ta banque.
+
+## Synchro bancaire (facultative)
+
+La synchro est désactivée par défaut. Si tu l'actives, un prestataire agréé DSP2, Enable Banking, transmet à Tideline les opérations et le solde de ton compte courant. Ces données transitent donc par ce prestataire avant d'arriver sur ton iPhone. Tu les autorises à chaque connexion, sur un écran qui l'indique, avec un lien vers la politique de confidentialité d'Enable Banking.
+
+Tes identifiants bancaires ne sont jamais saisis dans Tideline : l'authentification a lieu sur la page de ta banque. Tideline ne reçoit que la session d'accès accordée par le prestataire.
+
+Tu peux désactiver la synchro à tout moment dans Réglages, ou révoquer l'accès depuis ton espace de ta banque. Les opérations déjà reçues restent sur ton iPhone jusqu'à ce que tu les supprimes.
+
+## Ce que Tideline ne fait pas
+
+Tideline n'effectue aucun virement et ne se connecte à aucun autre compte bancaire ou de courtage.
+
+## Assistant (à venir)
+
+Une fonction d'assistance par IA est prévue. Elle sera facultative et soumise à ton accord explicite, avec des données anonymisées et un écran qui montre ce qui est envoyé. Cette fonction n'est pas disponible à ce jour.
+
+## Supprimer tes données
+
+Supprime l'app : toutes les données stockées sur ton iPhone sont effacées.
+
+## Contact
+
+Pour toute question : **[ADRESSE DE CONTACT À RENSEIGNER AVANT PUBLICATION]**
